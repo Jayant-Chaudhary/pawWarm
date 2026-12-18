@@ -1,0 +1,16 @@
+{
+  "name": "pawwarm",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "infra",
+    "services",
+    "apps/web"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=services && npm run build --workspace=infra && npm run build --workspace=apps/web",
+    "test": "npm test --workspace=services",
+    "synth": "npm run synth --workspace=infra",
+    "deploy": "npm run deploy --workspace=infra"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+cdk.out/
+.cdk.staging/
+.env
+.env.*
+*.log
+.DS_Store
+coverage/
+*.tsbuildinfo
