@@ -1,0 +1,9 @@
+{
+  "PawWarmStack": {
+    "Region": "",
+    "UserPoolId": "",
+    "UserPoolClientId": "",
+    "ApiUrl": "",
+    "MediaBucketName": ""
+  }
+}
